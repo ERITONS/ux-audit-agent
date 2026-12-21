@@ -32,7 +32,7 @@ Por que não um script Playwright tradicional? Porque eles respondem a perguntas
 
 ## A skill por dentro
 
-O núcleo do projeto tem cerca de 90 linhas de Markdown. Este é o método (versão do commit `10e5b8c`):
+O núcleo do projeto tem cerca de 90 linhas de Markdown. Este é o método (versão do commit `005d36f`):
 
 ```markdown
 # Workflow
@@ -211,12 +211,10 @@ E encontrou 3 problemas novos, um deles criado pela minha própria correção. C
 
 Em números:
 
-| | Auditoria | Reauditoria |
-|---|---|---|
-| Tempo de execução | 9 min 47 s | 5 min 10 s |
-| Capturas | 22 | 13 |
-| Achados | 23 (concordei com todos) | 3 novos (concordei com todos) |
-| Custo estimado | não medido | US$ 3,85 |
+- **Tempo de execução:** 9 min 47 s na auditoria e 5 min 10 s na reauditoria.
+- **Capturas:** 22 na auditoria e 13 na reauditoria.
+- **Achados:** 23 na auditoria e 3 novos na reauditoria. Concordei com todos.
+- **Custo estimado:** US$ 3,85 na reauditoria. O custo da primeira auditoria não foi medido.
 
 O custo é a estimativa equivalente à API que o `/cost` do Claude Code mostrou, com o modelo `claude-opus-5-5`. Como uso assinatura, é uma referência de consumo, não um valor cobrado. A reauditoria rodou na mesma conversa da primeira, então o valor inclui reprocessar o histórico anterior. Foram cerca de 6 milhões de tokens lidos do cache e 28 mil de saída, somados ao longo de 26 chamadas ao modelo. Não é uma janela de contexto de 6 milhões: cada chamada reenvia o contexto acumulado, incluindo o conteúdo das páginas, e o cache é o que mantém o custo baixo. Ainda não comparei com uma reauditoria em sessão nova para medir o peso do histórico.
 
