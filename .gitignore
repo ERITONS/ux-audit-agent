@@ -1,0 +1,24 @@
+browser-profile/
+.env
+auth.json
+screenshots/
+reports/
+journeys/
+
+# Configuração, sessões e credenciais locais
+.env.*
+!.env.example
+.claude/settings.local.json
+.playwright-mcp/
+playwright/.auth/
+storage-state*.json
+storageState*.json
+auth*.json
+*.pem
+*.key
+
+# Arquivos temporários
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
