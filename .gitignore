@@ -22,3 +22,6 @@ node_modules/
 __pycache__/
 .DS_Store
 Thumbs.db
+
+# Documentos internos de trabalho
+docs/plano-revisao-artigo-medium.md

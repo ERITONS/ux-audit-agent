@@ -4,7 +4,7 @@
 
 Os arquivos deste repositório preparam o projeto para publicação. Eles não criam um repositório no GitHub nem ativam regras remotas automaticamente.
 
-O destino confirmado pelo mantenedor é [ERITONS/ux-audit-agent](https://github.com/ERITONS/ux-audit-agent). O link já está em [artigo.md](artigo.md); confira que ele está acessível publicamente antes de divulgar.
+O destino confirmado pelo mantenedor é [ERITONS/ux-audit-agent](https://github.com/ERITONS/ux-audit-agent). O link já está em [artigo-medium.md](artigo-medium.md); confira que ele está acessível publicamente antes de divulgar.
 
 ## 1. Revise o conteúdo público
 
@@ -62,4 +62,4 @@ Referências oficiais: [code owners](https://docs.github.com/en/repositories/man
 
 ## 4. Apresente o projeto
 
-Confirme que a licença e os modelos de contribuição aparecem no GitHub. Ative Issues se quiser receber relatos e sugestões. Use [o artigo](artigo.md) como base para o blog e [o texto curto](divulgacao.md) para a divulgação, após preencher o link público real.
+Confirme que a licença e os modelos de contribuição aparecem no GitHub. Ative Issues se quiser receber relatos e sugestões. Use [o artigo](artigo-medium.md) como base para o blog e [o texto curto](divulgacao.md) para a divulgação, após preencher o link público real.
