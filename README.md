@@ -102,7 +102,7 @@ Revisão humana e priorização das melhorias
 
 A skill define o papel do agente, o fluxo de investigação, a escala de severidade de 0 a 4 e os campos do relatório. O Playwright MCP fornece as ferramentas do navegador; o harness organiza a sessão, as permissões e as chamadas ao modelo e às ferramentas.
 
-Leia o [artigo sobre a origem e o funcionamento do projeto](docs/artigo.md).
+Leia o [artigo sobre a origem e o funcionamento do projeto](docs/artigo-medium.md).
 
 ## Adaptar a outro harness
 
