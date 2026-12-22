@@ -4,6 +4,7 @@ auth.json
 screenshots/
 reports/
 journeys/
+plans/
 
 # Configuração, sessões e credenciais locais
 .env.*
