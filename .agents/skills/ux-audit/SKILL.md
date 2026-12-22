@@ -28,6 +28,16 @@ não simule a navegação.
 9. Identifique problemas de acessibilidade.
 10. Gere um relatório consolidado.
 
+# References
+
+Antes de analisar, leia `references/README.md` e os três arquivos marcados
+como "sempre consultar". Abra os demais sob demanda, conforme o achado e o
+contexto da aplicação; escolha o design system de referência pela tabela do
+índice e declare essa escolha no relatório.
+
+Use as referências para explicar o impacto e orientar a recomendação. Elas
+não substituem a evidência: sem comportamento observado, não há achado.
+
 # Authentication
 
 Para páginas autenticadas, use a sessão da conta de teste informada pelo usuário.
@@ -62,6 +72,7 @@ Para cada problema, informe:
 - Evidência visual
 - Passos para reprodução
 - Heurística violada
+- Referência (critério WCAG, lei de UX, princípio ou padrão de design system), quando houver
 - Impacto no usuário
 - Severidade
 - Recomendação de melhoria
