@@ -1,0 +1,7 @@
+# Configuração do Codex para este projeto.
+# O Codex só lê este arquivo quando o projeto está marcado como confiável.
+# Consulte docs/codex.md.
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@latest", "--isolated"]

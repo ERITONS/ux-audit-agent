@@ -4,7 +4,7 @@ Um agente para explorar aplicações web, mapear jornadas e identificar atritos 
 
 O projeto nasceu durante a evolução do **ClinicaCopy**, quando revisar todas as telas manualmente se tornou um gargalo. A proposta é apoiar quem desenvolve produtos e precisa de uma primeira avaliação de UX, UI, acessibilidade e usabilidade.
 
-Hoje o agente é uma **skill em Markdown para Claude Code**, usando **Playwright MCP** para controlar o navegador. Não há servidor, pacote ou modelo próprio neste repositório. A qualidade da análise depende do modelo, das ferramentas disponíveis e do escopo informado.
+Hoje o agente é uma **skill em Markdown para Claude Code e Codex**, usando **Playwright MCP** para controlar o navegador. Não há servidor, pacote ou modelo próprio neste repositório. A qualidade da análise depende do modelo, das ferramentas disponíveis e do escopo informado.
 
 ## O que ele faz
 
@@ -22,7 +22,7 @@ A auditoria não garante cobertura de todas as telas ou estados. Ela apoia a rev
 ### Pré-requisitos
 
 - Git e Node.js 20 ou superior, com `npx`.
-- Claude Code instalado e autenticado. O acesso ao modelo segue os custos e condições do provedor.
+- Claude Code ou Codex instalado e autenticado. O acesso ao modelo segue os custos e condições do provedor.
 - Uma aplicação acessível pelo navegador e autorização para avaliá-la.
 - Para áreas autenticadas, uma conta de teste com os perfis que deseja avaliar.
 
@@ -31,6 +31,8 @@ A auditoria não garante cobertura de todas as telas ou estados. Ela apoia a rev
 Faça um clone ou baixe o ZIP deste repositório e abra um terminal na pasta. Se estiver lendo uma cópia ainda não publicada, siga o [guia de publicação](docs/publicacao.md).
 
 ### 2. Configure o navegador
+
+Os passos abaixo usam o Claude Code. Para o Codex, siga o [guia do Codex](docs/codex.md), que já traz a configuração do Playwright MCP em `.codex/config.toml`.
 
 Na pasta do projeto, registre o Playwright MCP no Claude Code:
 
@@ -89,7 +91,7 @@ Veja o [exemplo fictício de relatório](examples/relatorio-ficticio.md) e o [mo
 ```text
 URL + persona + escopo
          ↓
-Claude Code carrega a skill ux-audit
+Claude Code ou Codex carrega a skill ux-audit
          ↓
 Playwright MCP: navegação, interação e capturas
          ↓
@@ -104,16 +106,16 @@ A skill define o papel do agente, o fluxo de investigação, a escala de severid
 
 Leia o [artigo sobre a origem e o funcionamento do projeto](docs/artigo-medium.md).
 
-## Adaptar a outro harness
+## Harness suportados
 
-O fluxo está em [`.claude/skills/ux-audit/SKILL.md`](.claude/skills/ux-audit/SKILL.md). Para usar outro ambiente:
+As instruções ficam em [`.agents/skills/`](.agents/skills/), pasta lida diretamente pelo Codex. Para o Claude Code, [`.claude/skills/ux-audit/SKILL.md`](.claude/skills/ux-audit/SKILL.md) aponta para o mesmo arquivo; altere sempre a versão em `.agents/skills/`. As regras gerais para agentes estão em [`AGENTS.md`](AGENTS.md).
 
-1. Carregue esse conteúdo no mecanismo de instruções ou skills do ambiente escolhido.
-2. Disponibilize ferramentas equivalentes de navegação, interação, captura e escrita de arquivos.
-3. Ajuste os nomes das ferramentas, as permissões e o mecanismo de autenticação.
-4. Execute uma auditoria em uma aplicação de teste e confira as evidências e a cobertura.
+| Harness | Invocação | Situação |
+| --- | --- | --- |
+| Claude Code | `/ux-audit` | Usado nas auditorias reais do projeto |
+| Codex | `$ux-audit` | Configuração documentada em [docs/codex.md](docs/codex.md); validação em uma auditoria completa pendente |
 
-O texto das instruções é portável, mas a integração e o comportamento em outros harnesses ainda precisam ser validados. Este repositório não inclui adaptadores prontos.
+Para outro ambiente, carregue o `SKILL.md` no mecanismo de instruções dele, disponibilize ferramentas equivalentes de navegação, captura e escrita de arquivos e confira as evidências em uma aplicação de teste. Este repositório não inclui adaptadores para outros harnesses.
 
 ## Contribuir
 
@@ -123,4 +125,4 @@ As contribuições são propostas por **fork + pull request** e revisadas por **
 
 ## Licença
 
-[MIT](LICENSE), com permissão para uso, modificação e distribuição, inclusive comercial, preservando o aviso da licença. Claude Code, os modelos e o Playwright MCP têm suas próprias licenças e condições.
+[MIT](LICENSE), com permissão para uso, modificação e distribuição, inclusive comercial, preservando o aviso da licença. Claude Code, Codex, os modelos e o Playwright MCP têm suas próprias licenças e condições.

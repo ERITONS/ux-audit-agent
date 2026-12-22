@@ -1,10 +1,10 @@
 # Login e configuração local
 
-Para avaliar áreas autenticadas, use uma conta de teste com o perfil de acesso da jornada. O login no Claude Code autentica o cliente de IA; o login na aplicação avaliada é uma etapa separada.
+Para avaliar áreas autenticadas, use uma conta de teste com o perfil de acesso da jornada. O login no Claude Code ou no Codex autentica o cliente de IA; o login na aplicação avaliada é uma etapa separada.
 
 ## Opção 1: login manual
 
-1. Inicie o Claude Code na raiz deste projeto, com Playwright MCP configurado conforme o [README](../README.md).
+1. Inicie o Claude Code ou o Codex na raiz deste projeto, com Playwright MCP configurado conforme o [README](../README.md) ou o [guia do Codex](codex.md).
 2. Peça ao agente para abrir a aplicação e aguardar o login.
 3. Faça login na janela do navegador controlado pelo Playwright MCP.
 4. Informe ao agente que pode continuar a auditoria.
@@ -25,7 +25,7 @@ Preencha os valores em um editor local. Se a senha contiver `#`, espaços ou car
 
 O projeto não possui um carregador automático de `.env` nem um script determinístico de login. A skill orienta o agente a usar esse arquivo **quando você solicitar**, desde que o harness permita ler arquivos locais e preencher o formulário pelo navegador.
 
-Exemplo de solicitação no Claude Code:
+Exemplo de solicitação no Claude Code (no Codex, troque `/ux-audit` por `$ux-audit`):
 
 ```text
 /ux-audit

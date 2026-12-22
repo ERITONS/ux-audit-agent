@@ -30,6 +30,7 @@ Não publique capturas, relatórios ou sessões de aplicações privadas. Se nã
 
 - Mantenha a documentação principal em português; traduções são bem-vindas.
 - Preserve o nome `ux-audit` e explique mudanças de compatibilidade.
+- Edite as skills em `.agents/skills/`; os arquivos em `.claude/skills/` só apontam para elas.
 - Diferencie comportamento já disponível de propostas futuras.
 - Prefira exemplos pequenos com dados inteiramente fictícios.
 - Não inclua credenciais, `.env`, cookies, perfis de navegador ou dados de clientes.
