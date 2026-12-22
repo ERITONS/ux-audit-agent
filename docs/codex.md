@@ -54,6 +54,20 @@ Depois, prepare a prévia das issues para o repositório minha-org/minha-app.
 As issues só são criadas com o `gh` autenticado e após a sua confirmação da
 prévia.
 
+## Opcional: SaaSFrame MCP
+
+Para que a auditoria e o plano de evolução busquem exemplos reais de telas e
+fluxos de SaaS, conecte o SaaSFrame na configuração do seu usuário (exige
+conta no SaaSFrame):
+
+```sh
+codex mcp add saasframe --url https://www.saasframe.io/api/mcp/pro
+codex mcp login saasframe
+```
+
+As skills só enviam ao SaaSFrame buscas genéricas, nunca a URL ou os dados da
+aplicação auditada. Veja as [regras de uso](../.agents/skills/ux-audit/references/padroes-saas/saasframe-mcp.md).
+
 ## Observações
 
 - O sandbox e as aprovações do Codex podem pedir confirmação para iniciar o

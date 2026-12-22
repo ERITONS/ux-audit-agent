@@ -30,6 +30,10 @@ Use as referências da auditoria, em `../ux-audit/references/`:
   `candidato` podem ser sugeridos como "padrão a documentar", nunca citados
   como se existissem.
 - `academico/metodos-de-avaliacao.md`, para definir como validar cada onda.
+- `padroes-saas/saasframe-mcp.md`, se as ferramentas do SaaSFrame MCP
+  estiverem disponíveis: busque exemplos reais e o `design_guide` do tipo de
+  tela para as mudanças das ondas 2 e 3, citando produto, tela e link, sem
+  enviar dados da aplicação auditada.
 
 # Workflow
 

@@ -47,6 +47,14 @@ Para login manual ou login assistido com `AUDIT_URL`, `AUDIT_EMAIL` e `AUDIT_PAS
 
 O comando usa a versão atual do servidor. Para reproduzir uma avaliação, registre a versão efetiva do MCP, o modelo e a versão da aplicação. Consulte a [documentação oficial do Playwright MCP](https://github.com/microsoft/playwright-mcp) para instalação e opções da plataforma.
 
+Opcional: para buscar exemplos reais de telas e fluxos de SaaS durante a auditoria e o plano de evolução, conecte o [SaaSFrame MCP](.agents/skills/ux-audit/references/padroes-saas/saasframe-mcp.md), que exige conta própria:
+
+```sh
+claude mcp add --transport http saasframe https://www.saasframe.io/api/mcp/pro
+```
+
+Depois, autentique em `/mcp` dentro do Claude Code. As skills enviam ao SaaSFrame apenas buscas genéricas, nunca a URL ou os dados da aplicação avaliada.
+
 ### 3. Inicie uma auditoria
 
 ```sh

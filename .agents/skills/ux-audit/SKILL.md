@@ -38,6 +38,11 @@ contexto da aplicação; escolha o design system de referência pela tabela do
 Use as referências para explicar o impacto e orientar a recomendação. Elas
 não substituem a evidência: sem comportamento observado, não há achado.
 
+Se as ferramentas do SaaSFrame MCP estiverem disponíveis, você pode buscar
+exemplos reais para as recomendações, seguindo
+`references/padroes-saas/saasframe-mcp.md`. Nunca envie a URL ou dados da
+aplicação auditada ao SaaSFrame.
+
 # Authentication
 
 Para páginas autenticadas, use a sessão da conta de teste informada pelo usuário.

@@ -13,6 +13,11 @@ Há duas camadas:
 
 Modelos: [padrão](_modelo-padrao.md) e [perfil de produto](_modelo-perfil.md).
 
+Com o SaaSFrame MCP conectado, a auditoria e o plano de evolução também podem
+buscar exemplos reais na hora; veja as regras em
+[saasframe-mcp.md](saasframe-mcp.md). O mesmo MCP ajuda a pesquisar novos
+padrões para este catálogo, que continua recebendo só texto próprio e links.
+
 ## Regras de conteúdo
 
 - Texto escrito por nós, a partir do uso público dos produtos e de
