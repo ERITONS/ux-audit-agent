@@ -11,7 +11,7 @@ Hoje o agente é uma **skill em Markdown para Claude Code e Codex**, usando **Pl
 - Explora as páginas acessíveis e registra as jornadas percorridas.
 - Simula a experiência de um usuário iniciante em desktop e mobile.
 - Captura evidências dos problemas observados.
-- Avalia heurísticas de Nielsen, consistência visual e indícios de problemas de acessibilidade, com base em [referências](.agents/skills/ux-audit/references/README.md): WCAG 2.2, leis de UX, design systems (Apple HIG, Material 3, Carbon, Fluent 2, GOV.UK, Atlassian, Polaris) e literatura acadêmica.
+- Avalia heurísticas de Nielsen, consistência visual e indícios de problemas de acessibilidade, com base em [referências](.agents/skills/ux-audit/references/README.md): WCAG 2.2, leis de UX, design systems (Apple HIG, Material 3, Carbon, Fluent 2, GOV.UK, Atlassian, Polaris), literatura acadêmica e um [catálogo de padrões de SaaS](.agents/skills/ux-audit/references/padroes-saas/README.md) em texto.
 - Produz um relatório com reprodução, impacto, severidade e recomendações.
 - Declara páginas bloqueadas, funcionalidades não testadas e hipóteses que precisam de validação.
 

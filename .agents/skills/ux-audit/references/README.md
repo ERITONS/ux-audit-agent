@@ -15,6 +15,7 @@ antes de citar números ou critérios em um relatório.
 - [Leis de UX](leis-de-ux.md): quando o atrito envolve escolha, alvo, memória ou espera.
 - [Core Web Vitals](performance-cwv.md): quando houver lentidão perceptível ou mudança de layout.
 - [Base acadêmica](academico/): para fundamentar a recomendação ou desempatar critérios.
+- [Padrões de SaaS](padroes-saas/README.md): exemplos de solução para a recomendação; cite só padrões com status `pronto`.
 
 ## Design systems: escolher pelo contexto da aplicação
 
