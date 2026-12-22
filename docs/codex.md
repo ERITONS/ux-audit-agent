@@ -42,6 +42,18 @@ Viewports: desktop 1440x900 e mobile 390x844.
 Salve em reports/, screenshots/ e journeys/.
 ```
 
+Depois da auditoria, gere o plano de evolução:
+
+```text
+$ux-evolution-plan
+
+Use o relatório mais recente em reports/ e as jornadas em journeys/.
+Depois, prepare a prévia das issues para o repositório minha-org/minha-app.
+```
+
+As issues só são criadas com o `gh` autenticado e após a sua confirmação da
+prévia.
+
 ## Observações
 
 - O sandbox e as aprovações do Codex podem pedir confirmação para iniciar o

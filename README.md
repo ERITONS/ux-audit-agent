@@ -81,10 +81,24 @@ Se `/ux-audit` não aparecer, confirme que abriu o Claude Code na raiz do projet
 | `reports/` | Relatório consolidado, impacto e recomendações |
 | `screenshots/` | Capturas que sustentam os achados |
 | `journeys/` | Caminhos percorridos, resultados e bloqueios |
+| `plans/` | Plano de evolução e prévia das issues |
 
 Essas pastas são locais e estão no `.gitignore`, pois podem conter dados da aplicação. As saídas são produzidas pelo agente durante a execução, não por um gerador determinístico.
 
 Veja o [exemplo fictício de relatório](examples/relatorio-ficticio.md) e o [modelo de jornada](examples/jornada.md).
+
+### 5. Planeje a evolução das jornadas
+
+Com o relatório e as jornadas prontos, a skill `ux-evolution-plan` compara cada jornada atual com uma jornada proposta, justifica as mudanças com as referências e os padrões de SaaS e organiza os itens em ondas:
+
+```text
+/ux-evolution-plan
+
+Use o relatório mais recente em reports/ e as jornadas em journeys/.
+Depois, prepare a prévia das issues para o repositório minha-org/minha-app.
+```
+
+As issues são criadas com o [GitHub CLI](https://cli.github.com/) somente depois que você aprovar a prévia em `plans/`. Veja o [exemplo fictício de plano](examples/plano-evolucao-ficticio.md).
 
 ## Como funciona
 
@@ -99,6 +113,10 @@ Análise das jornadas e evidências pelo modelo
          ↓
 Relatório + screenshots + registro das jornadas
          ↓
+ux-evolution-plan: jornada atual × proposta, guidelines e padrões
+         ↓
+Plano em ondas + issues (após confirmação)
+         ↓
 Revisão humana e priorização das melhorias
 ```
 
@@ -108,12 +126,12 @@ Leia o [artigo sobre a origem e o funcionamento do projeto](docs/artigo.md).
 
 ## Harness suportados
 
-As instruções ficam em [`.agents/skills/`](.agents/skills/), pasta lida diretamente pelo Codex. Para o Claude Code, [`.claude/skills/ux-audit/SKILL.md`](.claude/skills/ux-audit/SKILL.md) aponta para o mesmo arquivo; altere sempre a versão em `.agents/skills/`. As regras gerais para agentes estão em [`AGENTS.md`](AGENTS.md).
+As instruções ficam em [`.agents/skills/`](.agents/skills/), pasta lida diretamente pelo Codex. Para o Claude Code, os arquivos em [`.claude/skills/`](.claude/skills/) apontam para os mesmos arquivos; altere sempre a versão em `.agents/skills/`. As regras gerais para agentes estão em [`AGENTS.md`](AGENTS.md).
 
 | Harness | Invocação | Situação |
 | --- | --- | --- |
-| Claude Code | `/ux-audit` | Usado nas auditorias reais do projeto |
-| Codex | `$ux-audit` | Configuração documentada em [docs/codex.md](docs/codex.md); validação em uma auditoria completa pendente |
+| Claude Code | `/ux-audit`, `/ux-evolution-plan` | `ux-audit` usado em auditorias reais; `ux-evolution-plan` ainda sem validação em um caso real |
+| Codex | `$ux-audit`, `$ux-evolution-plan` | Configuração documentada em [docs/codex.md](docs/codex.md); skills reconhecidas pelo Codex, auditoria completa ainda não validada |
 
 Para outro ambiente, carregue o `SKILL.md` no mecanismo de instruções dele, disponibilize ferramentas equivalentes de navegação, captura e escrita de arquivos e confira as evidências em uma aplicação de teste. Este repositório não inclui adaptadores para outros harnesses.
 
